@@ -16,7 +16,7 @@
 ### 国内云盘分流
 
 - **baidu**：https://pan.baidu.com/s/1Qg1ZkJBQxgtuCMT_X6f03g（提取码：`wnys`）
-- **feishu**：https://my.feishu.cn/docx/D75Ydb9e5omGBnxe1CKcvp1xnjf
+- **feishu**：https://my.feishu.cn/docx/Af9Fdj5QJoTJtLxiYl6csSD6n1d
 
 ## 更新日志 (`v1.1.2`)
 
