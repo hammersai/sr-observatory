@@ -17,6 +17,7 @@
 
 - **baidu**：https://pan.baidu.com/s/1Qg1ZkJBQxgtuCMT_X6f03g（提取码：`wnys`）
 - **feishu**：https://my.feishu.cn/docx/Af9Fdj5QJoTJtLxiYl6csSD6n1d
+- **quark**：https://pan.quark.cn/s/9a16e09321cb
 
 ## 更新日志 (`v1.1.2`)
 
