@@ -2,6 +2,8 @@
 
 > 让多款 AI 助手共享长期记忆的本地桌面工作台：一站式原生接入、默认全局互通与本地智能精排、可选工作区隔离及跨设备安全备份。
 
+**支持系统**：macOS (Apple Silicon)
+
 ## 核心亮点
 
 - 跨工具共享长期记忆：一站式原生接入 Antigravity、Claude Code、Codex、WorkBuddy、Cursor 等主流 AI 助手
